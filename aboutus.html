@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TDM's WATER</title>
+    <link rel="icon" href="images/favicon.png" type="image/png" sizes="any" />
+    <link rel="apple-touch-icon" href="images/favicon.png" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="./css/bootstrap-grid.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="main-nav">
+      <div class="nav-brand">
+        <lable class="logo">TDM</lable>
+        <label class="logo1">Waters</label>
+      </div>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul class="list nav-menu" id="navMenu">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="products.html">PRODUCTS</a></li>
+        <li><a href="services.html">SERVICES</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+        <li><a href="#" aria-current="page">ABOUT US</a></li>
+      </ul>
+    </nav>
+    <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+    <main>
+      <h1 class="team" data-aos="fade-up"
+     data-aos-anchor-placement="top-bottom" data-aos-delay="200" data-aos-duration="600">More About TDM Waters</h1>
+      <div class="container-fluid about">
+        <div class="row">
+          <div class="col-7">
+            <h3 class="knowmore" data-aos="fade-up"
+     data-aos-anchor-placement="top-bottom" data-aos-delay="300" data-aos-duration="600">Know More About Us!</h3>
+              <h3 class="aboutdescription" data-aos="fade-up"
+     data-aos-anchor-placement="top-bottom" data-aos-delay="500" data-aos-duration="600">
+                <p>Our Company Has Been Worked From 1970's In India. We Provided High Quality Water And Water Purifier Systems To Your Offices And Your Homes.</p>
+                <p>We Know The Importance Of Water Basically, Pure Water So, We Have Been Worked Best For Your Family. Water Is The Main Component Or You Can Say Part Of Our Precious Life So, Our Company will Provide You Best Water Purifiers.</p>
+                <p>As You Know Another Name Of Water Is Life So, We Provid A Watre With Natural PH Balance And Teste. Without This Criteria Your Health May Be In Danger Now Or After.</p>
+                <p>Our Water Purifier Systems Approved By Several Countries (BD, INDIA, USA, UK, UAE) Due To The Purity Of The Water Purifier Systems.</p>
+              </h3>
+              <h2 class="greeting" data-aos="zoom-in-right" data-aos-delay="600">Drink Pure, Stay Safe, With TDM Waters"</h2>
+          </div>
+          <div class="col-5">
+            <div class="card aboutimg" data-aos="zoom-in-right" data-aos-delay="600" data-aos-duration="1000">
+              <img src="./images/blackfilter.png" alt="this is img" width="80%">
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-6">
+            <h2 class="aboutaddress">ABOUT AND ADDRESS</h2>
+              <h3 class="aboutdescription">Pure Watre Is The Base Of Health.
+                Drinking Water Without Harmfull Substance.
+                We Know The Importance Of Life,So We Give 99.99% Original watre Purifier Products to our customer.Our Water Purifier Product quality is certified or approved by the indian government.</h3>
+                <h3 class="address">Address : 143,Magannagar - 2,Katargam,Surat </h3>
+                <h3 class="address">Email : mayurtarsariya2@gmail.com </h3>
+                <h3 class="address"> Contact No : +91 94099 73003 </h3>
+          </div>
+          <div class="col-6"> <h2 class="aboutaddress">
+            LEAVE A SUGGESTION</h2>
+            <form method="get" onsubmit="return formvalidate()" autocomplete="off">
+              <input type="text" id="name1" name="name1" required placeholder="Enter Your Name..." class="footerfield">
+              <textarea name="suggestion" id="suggestion" cols="30" rows="3" placeholder="Enter Your Suggestion Here..." class="footerfield"></textarea>
+              <br>
+              <button type="submit" class="btnfooter">LEAVE SUGGESTION</button>
+          </div>
+        </div>
+      </div>
+      <center>
+        <img class="socialmedia" src="./images/facebook.png" alt="" height="30px" width="30px">
+        <img class="socialmedia" src="./images/twitter.png" alt="" height="30px" width="30px">
+        <img class="socialmedia" src="./images/linkedin.png" alt="" height="30px" width="30px">
+        <img class="socialmedia" src="./images/instagram.png" alt="" height="30px" width="30px">
+      </div>
+      </center>
+      <h5 class="copyright" style="text-align: center;">2023 © All Rights Reserved | Designed and Developed by TDM Waters</h5>
+    </footer>
+    <script>
+      function formvalidate(){
+        let name=document.getElementById('name1').value;
+        let suggestion=document.getElementById('suggestion').value;
+        if (!/^[a-zA-Z ]+$/.test(name)) {
+          alert("Name Contains Only Letters And Space😁");
+          return false;
+        }
+        if (!/^[a-zA-Z ]+$/.test(suggestion)) {
+          alert("Suggestion Contains Only Letters And Space😁");
+          return false;
+        } }
+     </script>
+     <script>
+      (function () {
+        var nav = document.querySelector('.main-nav');
+        var toggle = document.getElementById('navToggle');
+        var menu = document.getElementById('navMenu');
+        var backdrop = document.getElementById('navBackdrop');
+        if (!toggle || !nav || !menu) return;
+
+        var mq = window.matchMedia('(max-width: 991px)');
+
+        function updateNavOverlayTop() {
+          if (!mq.matches) return;
+          nav.style.setProperty('--nav-overlay-top', nav.offsetHeight + 'px');
+        }
+
+        function setOpen(open) {
+          nav.classList.toggle('nav-open', open);
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+          toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+          if (backdrop) {
+            backdrop.classList.toggle('is-visible', open);
+            backdrop.setAttribute('aria-hidden', open ? 'false' : 'true');
+          }
+          document.body.style.overflow = open && mq.matches ? 'hidden' : '';
+        }
+
+        toggle.addEventListener('click', function () {
+          updateNavOverlayTop();
+          setOpen(!nav.classList.contains('nav-open'));
+        });
+
+        if (backdrop) {
+          backdrop.addEventListener('click', function () {
+            setOpen(false);
+          });
+        }
+
+        menu.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            if (mq.matches) {
+              setOpen(false);
+            }
+          });
+        });
+
+        window.addEventListener('resize', function () {
+          updateNavOverlayTop();
+          if (!mq.matches) {
+            setOpen(false);
+          }
+        });
+
+        updateNavOverlayTop();
+
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && nav.classList.contains('nav-open')) {
+            setOpen(false);
+          }
+        });
+      })();
+    </script>
+     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
